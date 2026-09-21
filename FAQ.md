@@ -1,5 +1,15 @@
 # FAQ
 
+## Do I need my own Discord application?
+
+No. An Application ID is always sent to Discord — the app cannot connect without one — but a fresh
+install starts on **this project's application**, so it works the moment you open it. The card then
+reads *Discord RP* and can use the assets uploaded to that application.
+
+Set your own Application ID (two minutes, free — see [Setup](Setup)) when you want your own name, icon
+and art assets. Clearing the field entirely means nothing is sent at all; the *Use the default
+application* button brings the built-in one back.
+
 ## The activity does not show up
 
 **Something is showing but not mine.** Discord puts **one** activity in the compact status slot, and a
@@ -12,7 +22,8 @@ still set — open your own profile (or a second account) to see it.
    nowhere to send it.
 2. **The status line in the app.** Green means connected. Red usually means a wrong Application ID or
    Discord not running.
-3. **The Application ID** is the long number from *your* application, not a bot token.
+3. **The Application ID** is the long number from your application — or the built-in default — not a
+   bot token.
 4. Press **Apply** once. It also recovers a connection Discord dropped.
 
 ## "Invalid Client ID" / the status stays red

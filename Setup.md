@@ -1,13 +1,23 @@
 # Setup
 
-You need your own Discord application — that is what makes the activity card possible. It takes about
-two minutes and it is free.
+## Do you need your own Discord application?
 
-## 1. Create the application
+Not necessarily. An Application ID is always sent to Discord — the app cannot connect without one —
+but it does not have to be *yours*:
+
+| What you set | What happens |
+| --- | --- |
+| **Nothing** (field empty) | Nothing is sent to Discord at all. No presence. |
+| **The default** — press *Use the default application* | The activity goes through this project's application: the card reads **Discord RP** and can use the assets uploaded to it. Zero setup. |
+| **Your own Application ID** | Your own name, icon and art assets on the card. About two minutes, free — below. |
+
+A fresh install starts on the default, so the app works the moment you open it. Setting your own is
+worth it if you want the card to be unmistakably yours.
+
+## 1. Create your own application (optional)
 
 1. Open <https://discord.com/developers/applications> and click **New Application**.
-2. Pick a name. This is *your* application, so use whatever you like (e.g. `Discord RP`, or your
-   handle). The name only shows when the activity has no `name` override — see *What maps to what*.
+2. Pick a name. It only shows when the activity has no `name` override — see *What maps to what*.
 3. Copy the **Application ID** (a long number). You will paste it into the app.
 
 ![General Information](https://raw.githubusercontent.com/quangpao/discord-rp-mac/main/dist/discord/0-app-icon-square-1024.png)
@@ -23,10 +33,15 @@ Two ways to get images into the activity card:
   **256 characters**, so short URLs win. Animated GIF/MP4 keys are only animated when they come from an
   external URL — see [Images and assets](Images).
 
+Art assets belong to the application, so on the default application you get that application's assets;
+your own application is what lets you add your own.
+
 ## 3. Enter the ID in the app
 
 1. Menu bar icon → **Edit This Preset…**
-2. **Connection → Application ID**: paste the number, then press **Apply**.
+2. **Connection → Application ID**: paste the number, then press **Apply**. Press **Use the default
+   application** to go back to the built-in one; the hint under the field says which of the three states
+   above you are in.
 
 Apply (or **Reconnect**) is what pushes the activity to Discord. Nothing else is needed — no token, no
 login, no bot.

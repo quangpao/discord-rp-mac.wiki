@@ -10,15 +10,15 @@ a ~2 MB app bundle, no Electron, no runtime to install.
 
 1. **Install** — take the `.dmg` from [Releases](https://github.com/quangpao/discord-rp-mac/releases/latest),
    or build from source (`git clone` + `./scripts/build-app.sh --install --run`).
-2. **[Set up your Discord application](Setup)** — create your own application, copy its Application ID,
-   upload your art assets, and enter the ID in the app.
+2. **Optional:** [set up your own Discord application](Setup) to get your own name, icon and art
+   assets. Without one the app uses this project's application and the card reads *Discord RP*.
 3. Press **Apply** in the app. That is what pushes the activity to Discord.
 
 ## Wiki pages
 
 | Page | What it covers |
 | --- | --- |
-| **[Setup](Setup)** | Discord Developer Portal walkthrough: application, Application ID, art assets, what maps to what in the activity card |
+| **[Setup](Setup)** | Built-in application or your own, the Developer Portal walkthrough, art assets, and what maps to what in the activity card |
 | **[FAQ](FAQ)** | The questions that come up most: nothing showing, invisible buttons, empty asset list, Gatekeeper, safety, Giphy errors |
 | **[Giphy key](Giphy-key)** | Bring your own key: where to get one, how it is stored, quota, private uploads |
 | **[Images and assets](Images)** | Image keys, external URLs vs uploaded assets, animated GIF/MP4, hosting |
