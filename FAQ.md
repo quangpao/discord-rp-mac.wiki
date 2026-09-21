@@ -99,6 +99,15 @@ Yes — MIT. See [LICENSE](https://github.com/quangpao/discord-rp-mac/blob/main/
   Discord exposes.
 - **Out of scope on purpose:** party size, join/spectate secrets, and game auto-detection.
 
+## How do I update?
+
+Take the newer `.dmg` from [Releases](https://github.com/quangpao/discord-rp-mac/releases/latest) and
+replace the app in Applications — or press **Check for Updates…** in the menu, which tells you the
+version you are on and offers the download page.
+
+Your presets, settings and Giphy key live outside the app bundle (Application Support and the Keychain),
+so they survive the replacement. Quit the app first; nothing else is needed.
+
 ## Where are the logs?
 
 `~/Library/Logs/DiscordRP/discord-rp.log` (and `last-presence.json`, the exact payload Discord
