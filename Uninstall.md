@@ -20,14 +20,9 @@ security delete-generic-password -s dev.quangpao.discordrp.giphy -a api-key 2>/d
 
 ## What was stored, and where
 
-| Data | Location | Secret? |
-| --- | --- | --- |
-| Presets and settings | `~/Library/Application Support/DiscordRPMac/*.json` | no |
-| Upload history (Giphy ids/URLs) | `~/Library/Application Support/DiscordRPMac/giphy-uploads.json` | no |
-| Your Giphy API key | macOS Keychain, item `dev.quangpao.discordrp.giphy` / `api-key` | **yes** |
-| Last payload sent to Discord + log | `~/Library/Logs/DiscordRP/` | no |
-
-The same inventory, plus what the app talks to on the network, is in
+Three places hold something, and all three are deleted above: the **app**, the **data directory**
+(`Application Support/DiscordRPMac`, including the Giphy upload history) and the **Keychain item** with
+your key. The complete inventory, plus what the app talks to on the network, is in
 [SECURITY.md](https://github.com/quangpao/discord-rp-mac/blob/main/SECURITY.md).
 
 **Note:** deleting the Keychain item does not revoke the key. If you want it dead, remove the app in the
