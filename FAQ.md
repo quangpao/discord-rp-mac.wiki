@@ -91,6 +91,14 @@ Nitro-gated, and this app does not touch those.
 
 Yes — MIT. See [LICENSE](https://github.com/quangpao/discord-rp-mac/blob/main/LICENSE).
 
+## What are the limitations?
+
+- **Memory** — around 75 MB resident. That is the SwiftUI/AppKit baseline rather than a leak; getting
+  under 30 MB would mean rebuilding the menu with a raw `NSStatusItem`/`NSMenu`.
+- **The card's name and icon come from your Discord application** — the app only fills the fields
+  Discord exposes.
+- **Out of scope on purpose:** party size, join/spectate secrets, and game auto-detection.
+
 ## Where are the logs?
 
 `~/Library/Logs/DiscordRP/discord-rp.log` (and `last-presence.json`, the exact payload Discord
