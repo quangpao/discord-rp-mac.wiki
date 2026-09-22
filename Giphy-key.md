@@ -10,7 +10,7 @@ Giphy key — which is why they are greyed out until you add one.
 
 ## Save it
 
-**In the app:** *Edit This Preset…* → card **“Giphy — bring your own key”** → paste → **Save to
+**In the app:** *Settings… → Giphy* → card **“Giphy — bring your own key”** → paste → **Save to
 Keychain**. The field is masked and the key is stored in your macOS Keychain.
 
 **From a terminal** (reads the key from stdin, never from the command line, so it cannot end up in your

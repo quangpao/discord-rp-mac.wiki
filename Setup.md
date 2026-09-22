@@ -38,7 +38,7 @@ your own application is what lets you add your own.
 
 ## 3. Enter the ID in the app
 
-1. Menu bar icon → **Edit This Preset…**
+1. Menu bar icon → **Settings…** → **Presets** (or `⌘E`)
 2. **Connection → Application ID**: paste the number, then press **Apply**. Press **Use the default
    application** to go back to the built-in one; hovering the field shows a tooltip naming the state you
    are in.
