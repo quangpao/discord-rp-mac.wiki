@@ -40,8 +40,8 @@ your own application is what lets you add your own.
 
 1. Menu bar icon → **Edit This Preset…**
 2. **Connection → Application ID**: paste the number, then press **Apply**. Press **Use the default
-   application** to go back to the built-in one; the hint under the field says which of the three states
-   above you are in.
+   application** to go back to the built-in one; hovering the field shows a tooltip naming the state you
+   are in.
 
 Apply (or **Reconnect**) is what pushes the activity to Discord. Nothing else is needed — no token, no
 login, no bot.
