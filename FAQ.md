@@ -4,11 +4,26 @@
 
 No. An Application ID is always sent to Discord — the app cannot connect without one — but a fresh
 install starts on **this project's application**, so it works the moment you open it. The card then
-reads *Discord RP* and can use the assets uploaded to that application.
+carries that application's name and can use the assets uploaded to it.
 
 Set your own Application ID (two minutes, free — see [Setup](Setup)) when you want your own name, icon
 and art assets. Clearing the field entirely means nothing is sent at all; the *Use the default
 application* button brings the built-in one back.
+
+## Can I show more than one activity at once?
+
+Yes — one card per Discord application. Discord renders a single card per application, so a second
+activity needs a **second Discord application**: create one in the Developer Portal, and upload that
+card's images to *that* application (asset names only exist in the application they were uploaded to).
+
+Add it in **Settings → Cards** with `+ Add card`, give it its own Application ID, tick it on, and press
+*Verify* — which also tells you the application's name, because that is what the card will be called.
+
+Two things worth knowing:
+
+- The members list shows **one** activity: Discord prefers a game it auto-detects over a Rich Presence
+  card even when several are live. Your profile popout shows all of them.
+- A card stays off while its Application ID is empty, and two cards cannot share one application id.
 
 ## The activity does not show up
 
