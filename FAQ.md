@@ -19,11 +19,23 @@ card's images to *that* application (asset names only exist in the application t
 Add it in **Settings → Cards** with `+ Add card`, give it its own Application ID, tick it on, and press
 *Verify* — which also tells you the application's name, because that is what the card will be called.
 
+Give each card its own **Shown as** value as well — Discord renders one activity per name (see the next question).
+
 Two things worth knowing:
 
 - The members list shows **one** activity: Discord prefers a game it auto-detects over a Rich Presence
   card even when several are live. Your profile popout shows all of them.
 - A card stays off while its Application ID is empty, and two cards cannot share one application id.
+
+## Why does only one of my cards show?
+
+Discord renders **one activity per activity name**. Two enabled cards whose presets share the value in
+the editor's **Shown as** field collide, and only one of them appears — the client keeps whichever
+arrived last, so the card you see can even change between restarts.
+
+Give each card its own `Shown as` value. Settings → Cards warns when two enabled cards collide and the
+**Make unique** button appends that card's name for you. This is worth knowing because it looks exactly
+like a broken app: both cards connect, both push, and only one shows.
 
 ## The activity does not show up
 
